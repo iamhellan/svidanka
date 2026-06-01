@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Секретное приглашение ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="hearts"></canvas>
+
+<div class="container" id="inviteBox">
+    <h2 id="mainTitle">Привет, солнышко! ✨</h2>
+    <p class="invitation-text" id="mainText">У меня есть к тебе заманчивое предложение... Пойдешь со мной на свидание?</p>
+
+    <div class="btn-group" id="actionButtons">
+        <button id="yesButton">Да, с удовольствием! 💖</button>
+        <button id="noButton">Я подумаю 😜</button>
+    </div>
+
+    <div id="secretDetails" style="display: none;">
+        <h3 class="neon-text">Ура! План перехвата активирован 🚀</h3>
+        <p class="sub-subtitle">Давай настроим детали нашей встречи:</p>
+
+        <div class="quest-details">
+            <label for="locationSelect" class="input-label">📍 <strong>Куда пойдём?</strong></label>
+            <select id="locationSelect" class="styled-select">
+                <option value="в кино с Henry Cavill 🎬">Кино с Henry Cavill 🎬</option>
+                <option value="в ресторан Luckee Yu 🥢">Luckee Yu 🥢</option>
+                <option value="в Steak House 🥩">Steak House 🥩</option>
+                <option value="в Шашлычную 🍖">Шашлычная 🍖</option>
+                <option value="в Макаронную 🍝">Макаронная 🍝</option>
+            </select>
+
+            <div class="datetime-block">
+                <div class="datetime-field" id="dateWrapper">
+                    <span class="input-label">📅 <strong>Дата встречи:</strong></span>
+                    <div class="input-container-box">
+                        <input type="date" id="dateInput" class="styled-input-field">
+                    </div>
+                </div>
+                <div class="datetime-field" id="timeWrapper">
+                    <span class="input-label">🕒 <strong>Время:</strong></span>
+                    <div class="input-container-box">
+                        <input type="time" id="timeInput" class="styled-input-field" value="18:00">
+                    </div>
+                </div>
+            </div>
+
+            <div class="quest-code-box" id="questBox">
+                <label for="promoInput" class="input-label">🔒 <strong>Введи секретный код для супер-бонуса:</strong></label>
+                <div class="promo-row">
+                    <input type="text" id="promoInput" inputmode="numeric" pattern="[0-9]*" placeholder="Дата начала отношений..." class="styled-input">
+                    <button id="checkPromoBtn">🎰 ИГРАТЬ</button>
+                </div>
+                <p id="promoError" style="color: #ff4a74; font-size: 12px; margin: 5px 0 0 0; display: none;">Неверный код, подумай еще! 🤫</p>
+            </div>
+
+            <div id="casinoMachine" class="casino-wrapper" style="display: none;">
+                <div class="casino-top-line">
+                    <div class="casino-header">🎰 VEGAS 🎰</div>
+                    <div class="slots-container">
+                        <div class="slot-window"><span id="slot1">❓</span></div>
+                        <div class="slot-window"><span id="slot2">❓</span></div>
+                        <div class="slot-window"><span id="slot3">❓</span></div>
+                    </div>
+                </div>
+                <div id="bonusSuccess" class="bonus-success-plate" style="display: none;">
+                    <div class="jackpot-title">🔥 JACKPOT! 🔥</div>
+                    <span id="unlockedBonusText">Массаж ног после прогулки + десерт за мой счет! 🍰✨</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="countdown-container">
+            <p class="countdown-title" id="countdownLabel">⏳ До нашей встречи осталось:</p>
+            <div id="timer">Выбери дату...</div>
+        </div>
+
+        <button id="sendResultBtn">Утвердить наш план! 💌</button>
+        <p class="copy-hint">Кнопка скопирует план, просто отправь его мне в ЛС! 😉</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
